@@ -47,6 +47,8 @@ The engine was designed to retrieve relevant customer evidence, distinguish betw
 
 ## Architecture
 
+![AI Customer Discovery Engine Architecture](architecture.png)
+
 ```text
 Customer Research Question
           ↓
